@@ -1,0 +1,23 @@
+# Only original code and research notes belong in source control.
+local/
+__pycache__/
+*.py[cod]
+*.bin
+*.BIN
+*.cue
+*.CUE
+*.iso
+*.chd
+*.exe
+*.dll
+*.prg
+*.PRG
+*.ram
+*.state*
+*.srm
+*.mcr
+*.gpr
+*.rep/
+*.log
+.env
+dist/
